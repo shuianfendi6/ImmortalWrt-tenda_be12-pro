@@ -10,7 +10,7 @@ on:
         description: Firmware config to build
         required: true
         type: choice
-        default: full
+        default: mini
         options:
           - full
           - mini
